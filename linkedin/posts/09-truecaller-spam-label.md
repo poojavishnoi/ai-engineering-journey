@@ -1,13 +1,13 @@
-# Post 10: How does a number you never saved show up as "Spam · Loan offer"?
+# Post 09: How does a number you never saved show up as "Spam · Loan offer"?
 
-**Status:** draft (for 2026-11-29) · **Topic:** everyday AI · **Image:** `images/10-truecaller-spam-label.png`
+**Status:** draft (for 2026-11-29) · **Topic:** everyday AI · **Image:** `images/09-truecaller-spam-label.png`
 
 ---
 
 Copy from the box below (GitHub has a copy button at its top right). Line breaks stay exactly as they are.
 
 ```text
-Everyday Engineering #10
+Everyday Engineering #9
 
 How does your phone know a number is spam when you've never saved it?
 
