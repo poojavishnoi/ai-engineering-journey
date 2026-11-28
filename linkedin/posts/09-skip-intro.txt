@@ -1,0 +1,40 @@
+Everyday Engineering #9
+
+How does "Skip Intro" know exactly where the intro ends?
+
+Last night I was binge-watching a series, pressing "Skip Intro" every episode without thinking. Then I noticed something. In one episode the intro started at 0:40, and in the next it started at 2:15, after a short scene. The button still appeared at the right second, and it disappeared exactly when the story started again.
+
+Nobody is sitting and marking this for thousands of episodes on every app. So how does the app know?
+
+Here's how it works, in 5 steps:
+
+1. Sound is turned into a fingerprint
+• The app doesn't listen to audio the way we do.
+• It cuts the sound into tiny slices, a fraction of a second each, and notes the strongest notes in each slice.
+• The result is like a barcode for the sound. It's the same idea Shazam uses to recognise a song.
+
+2. Episodes of the same season are compared
+• The intro is the one part that sounds exactly the same in episode 1, episode 2 and episode 3.
+• The system lines up the fingerprints of two episodes and looks for a long stretch that matches.
+• If episode 1 from 0:40 to 1:35 matches episode 2 from 2:15 to 3:10, that's the intro. It doesn't matter that it starts at a different time.
+
+3. Sound works better than video here
+• Comparing audio is far cheaper than comparing every video frame.
+• The visuals in an intro can change, like different names in the credits, but the theme song stays the same.
+
+4. The tricky cases need extra rules
+• A song that plays twice inside the same show could look like an intro, so the match has to be long and near the start.
+• If the intro is different in every episode, there's nothing to match. Then the system looks for other clues, like music with no dialogue or the show's title on screen. If it still isn't sure, it simply shows no button.
+• "Previously on…" recaps are different every episode, so they need a different trick: the system checks for scenes that already appeared in earlier episodes.
+
+5. Machines do the bulk, people check the big shows
+• When Netflix launched the button in 2017, people tagged the intros by hand.
+• Today, most of this is detected automatically, and popular titles still get a human check.
+
+The trade-off is about timing. If the button skips a few seconds too far, you miss the first line of the episode. If it shows up in the wrong place, it breaks a scene. So these systems prefer to show no button at all rather than a wrong one.
+
+So the app doesn't really know what an intro is. It just finds the one minute that never changes.
+
+Which show's intro do you never skip?
+
+#EverydayEngineering #AI #MachineLearning #ProductEngineering #LearningInPublic
