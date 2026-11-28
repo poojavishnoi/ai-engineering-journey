@@ -14,7 +14,8 @@
 - [ ] How does the IRCTC Tatkal system survive 10 AM?
 - [x] Why does WhatsApp show 2 grey ticks, then blue? → `posts/02-whatsapp-ticks.md`
 - [ ] Why do OTP SMS messages auto-fill on Android but not always on iOS?
-- [ ] How does Instagram show a blurred image before the real one loads?
+- [ ] How does Instagram show a blurred image before the real one loads? (blurhash)
+- [ ] How does an OTP SMS fill itself in without the app reading your messages? (SMS Retriever, RN work)
 - [ ] Why does "Pay ₹1 to verify" exist on so many apps?
 - [x] How does BookMyShow stop two people booking the same seat? → `posts/05-bookmyshow-same-seat.md`
 - [x] Why does the cab price almost double when it rains? (surge pricing, hexagon zones) → `posts/08-surge-pricing-rain.md`
@@ -31,6 +32,10 @@
 - [x] You talked about it, now you see ads: is your phone listening? (ad systems, embeddings) → `posts/07-is-my-phone-listening.md`
 - [ ] How does "Hey Siri" work without your phone listening to everything?
 - [ ] Why do AI answers come word by word instead of all at once? (streaming)
+- [x] How does a number you never saved show up as "Spam · Loan offer"? (crowdsourcing + spam classifier) → `posts/10-truecaller-spam-label.md`
+- [ ] Why does Swiggy's "arriving in 12 min" jump to 18? (ETA prediction)
+- [ ] How does your bank block a fraud payment in under a second? (fraud scoring)
+- [ ] Your keyboard learned your Hinglish but chats never left the phone (federated learning)
 
 ## 📱 From my own work (stories that build credibility)
 - [ ] Why do payment apps have a "pending" state at all? (state machines)

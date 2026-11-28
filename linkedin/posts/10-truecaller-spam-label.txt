@@ -1,0 +1,42 @@
+Everyday Engineering #10
+
+How does your phone know a number is spam when you've never saved it?
+
+Yesterday, an unknown number called me. Before I could even pick up, the screen said "Spam · Loan offer · reported by 4,800 people". I had never seen that number in my life. So how did my phone know who it was, and what they wanted, within one ring?
+
+I looked into how caller ID apps like Truecaller do it. It's a mix of crowdsourcing and machine learning.
+
+Here's how it works, in 5 steps:
+
+1. A phonebook made from everyone's phonebook
+• Many people who install the app let it read their contacts.
+• If 300 people saved a number as "Ravi Plumber", that becomes the name you see.
+• Names are voted on. The most common one wins, and odd ones like "Don't pick" or "Mummy" get filtered out.
+
+2. People report spam
+• Every time someone marks a number as spam and picks a reason (loan, insurance, fraud), it gets counted.
+• Thousands of reports with the same reason turn into the label "Loan offer".
+
+3. Patterns catch new spam numbers before anyone reports them
+• A brand-new spam number has zero reports, but its behaviour gives it away.
+• It calls hundreds of strangers in an hour, most calls get cut within a few seconds, and almost nobody has it saved.
+• A normal person calls the same few people again and again, and many of them have that person saved.
+• A model learns these patterns from millions of calls and flags numbers that look like spammers, even with no reports.
+
+4. The answer has to arrive before the second ring
+• When your phone rings, the app sends the number to a server and gets the name and label back in a fraction of a second.
+• The most reported spam numbers are also stored on your phone, so the warning works even without internet.
+
+5. It keeps correcting itself
+• If many people pick up a flagged number and mark it "not spam", the label fades.
+• This matters because real people get flagged too, like a delivery agent who calls 40 strangers a day.
+
+The trade-off is hard. If the system is too strict, your doctor's clinic or a delivery agent gets labelled spam and you miss an important call. If it is too relaxed, scam calls get through.
+
+There's a privacy side too. Your name is probably in this phonebook even if you never installed the app, because someone who saved your number did.
+
+So that "Spam" label isn't one company's opinion. It's thousands of strangers pressing "reject", added up.
+
+What's the strangest name a caller ID app has shown for your own number?
+
+#EverydayEngineering #AI #MachineLearning #SystemDesign #LearningInPublic
