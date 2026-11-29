@@ -32,7 +32,8 @@
 - [x] You talked about it, now you see ads: is your phone listening? (ad systems, embeddings) → `posts/07-is-my-phone-listening.md`
 - [ ] How does "Hey Siri" work without your phone listening to everything?
 - [ ] Why do AI answers come word by word instead of all at once? (streaming)
-- [x] How does "Skip Intro" know exactly where the intro ends? (audio fingerprinting + ML) → `posts/09-skip-intro.md`
+- [x] How does Spotify know a song you've never heard is your type? (embeddings, collaborative filtering) → `posts/09-discover-weekly.md`
+- [ ] How does "Skip Intro" know exactly where the intro ends? (audio fingerprinting + ML) → drafted in `posts/spare-skip-intro.md`, renumber when used
 - [ ] How does a number you never saved show up as "Spam · Loan offer"? (crowdsourcing + spam classifier) → drafted in `posts/spare-truecaller-spam-label.md`, renumber when used
 - [ ] Why does Swiggy's "arriving in 12 min" jump to 18? (ETA prediction)
 - [ ] How does your bank block a fraud payment in under a second? (fraud scoring)

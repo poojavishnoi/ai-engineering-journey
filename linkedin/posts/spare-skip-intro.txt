@@ -1,13 +1,4 @@
-# Post 09: How does "Skip Intro" know exactly where the intro ends?
-
-**Status:** draft (for 2026-11-29) · **Topic:** everyday AI (audio fingerprinting + ML) · **Image:** `images/09-skip-intro.png`
-
----
-
-Copy from the box below (GitHub has a copy button at its top right). Line breaks stay exactly as they are.
-
-```text
-Everyday Engineering #9
+Everyday Engineering #NN
 
 How does "Skip Intro" know exactly where the intro ends?
 
@@ -47,14 +38,3 @@ So the app doesn't really know what an intro is. It just finds the one minute th
 Which show's intro do you never skip?
 
 #EverydayEngineering #AI #MachineLearning #ProductEngineering #LearningInPublic
-```
-
----
-
-## Behind the post (for you, not for posting)
-- **Honesty check:** Netflix launched Skip Intro in 2017. Netflix has said the intro timings were originally tagged manually. How Netflix does it today isn't fully public. Plex and the open-source Jellyfin "Intro Skipper" plugin publicly describe the exact method in steps 1 and 2: compare audio fingerprints (Jellyfin uses Chromaprint) across episodes of the same season. Amazon has written about using machine learning to detect intros, recaps and end credits on Prime Video. So the post describes the well-known general method, not any one company's exact pipeline. The 0:40 and 2:15 timings are illustrative.
-- **What "strongest notes" means:** the audio is turned into a spectrogram (which frequencies are loud at each moment). The fingerprint keeps only the peaks, which makes it robust to small volume or quality changes. Shazam's 2003 paper describes this peak-pairing approach.
-- **Why a season and not one episode:** you can't find a repeating part from one episode alone. With two or more episodes, the intro is the longest stretch that matches across them. A "cold open" (the scene before the intro) is why the intro rarely starts at 0:00.
-- **Recaps:** a recap reuses clips from earlier episodes, so it can be found by matching against previous episodes instead of the same position in the next one.
-- **The AI angle (link to your roadmap):** fingerprint matching is classic signal processing, not AI. The ML part is classifying segments (intro, recap, credits, story) and handling the messy cases. It's similar to what you saw with embeddings: turn something (here, sound) into numbers, then measure how similar two pieces are.
-- **"Skip Credits" / "Next Episode":** this uses the same idea. Credits roll over a black or still background with scrolling text, which a vision model detects easily, and that's when the "Next Episode" countdown appears.
