@@ -44,3 +44,11 @@
 - [ ] How can an app change its screens without an app-store update? (server-driven UI)
 - [ ] Why your alarm app sometimes doesn't ring (Android battery optimisation)
 - [ ] Kill switches: how apps turn features off for millions of users in seconds
+
+## 💬 WhatsApp system design
+- [x] How does "last seen" stay accurate for 3 billion people? (presence, heartbeats, subscribe-on-view) → `posts/10-whatsapp-last-seen.md`
+- [ ] Your phone was off for 3 days. How did every message still arrive, in order? (offline queues)
+- [ ] How does "Delete for everyone" work, and why the time limit?
+- [ ] How does WhatsApp Web work when your phone is off? (multi-device)
+- [ ] Forward a video to 500 people: uploaded 500 times? (upload once, share the key)
+- [ ] How does WhatsApp know a message was "Forwarded many times" if it can't read it?

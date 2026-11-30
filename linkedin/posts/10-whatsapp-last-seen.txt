@@ -1,0 +1,41 @@
+Everyday Engineering #10
+
+How does WhatsApp "last seen" stay accurate for 3 billion people?
+
+Last night a friend messaged me, "You were online at 2 am?" I wasn't. I had closed WhatsApp at 1:50 and gone to sleep. That got me thinking. More than 3 billion people use WhatsApp, and every one of them opens and closes the app many times a day. How does it keep track of all that, and why is it sometimes a little wrong?
+
+Here's how it works, in 5 steps:
+
+1. Your phone keeps a line open
+• While WhatsApp is open, your phone holds a constant connection to WhatsApp's servers.
+• This is the same connection that makes messages arrive instantly.
+• So the server knows a simple thing: if your line is open, you're online.
+
+2. Closing the app saves one number
+• When you leave the app, your phone tells the server you're going away.
+• The server notes the time. That's your "last seen".
+• It's just one small number per person, kept in fast memory, not in a big database.
+
+3. Sometimes the goodbye never arrives
+• You walk into a lift and lose network, or your phone's battery dies. The server never hears "I'm leaving".
+• So your phone also sends a small "I'm still here" signal every so often.
+• When these signals stop, the server waits a little, then marks you offline.
+• That short wait is why someone can still show "online" for a bit after they've actually gone.
+
+4. Nobody is told unless they're looking
+• The simple design would be to tell all your contacts every time you come online or go offline.
+• With 3 billion people, hundreds of contacts each, and dozens of app opens a day, that's far too many updates to send.
+• So WhatsApp waits until someone opens your chat. Only then does their phone ask, "Tell me about this person."
+• Updates flow only while that chat is open. When they close it, the updates stop.
+
+5. Every answer goes through a privacy check
+• Before sharing your status, the server checks your setting: everyone, only your contacts, or nobody.
+• It works both ways. If you hide your last seen, you can't see other people's either.
+
+The trade-off is accuracy vs. battery. If your phone sent "I'm still here" every second, your status would be perfect, but your battery and data would drain fast. So WhatsApp sends it less often and accepts that "online" is sometimes a few moments behind.
+
+So "last seen today at 11:42 pm" is just one small number, sent only to the person who happens to be looking at that moment.
+
+Do you keep your last seen on, or off?
+
+#EverydayEngineering #SystemDesign #WhatsApp #BackendEngineering #LearningInPublic
