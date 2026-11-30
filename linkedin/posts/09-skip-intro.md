@@ -1,13 +1,13 @@
-# Spare post: How does "Skip Intro" know exactly where the intro ends?
+# Post 09: How does "Skip Intro" know exactly where the intro ends?
 
-**Status:** spare draft (renumber when used) · **Topic:** everyday AI (audio fingerprinting + ML) · **Image:** `images/spare-skip-intro.png`
+**Status:** published (as #9) · **Topic:** everyday AI (audio fingerprinting + ML) · **Image:** `images/09-skip-intro.png`
 
 ---
 
 Copy from the box below (GitHub has a copy button at its top right). Line breaks stay exactly as they are.
 
 ```text
-Everyday Engineering #NN
+Everyday Engineering #9
 
 How does "Skip Intro" know exactly where the intro ends?
 
