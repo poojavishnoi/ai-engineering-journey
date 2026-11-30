@@ -46,7 +46,7 @@
 - [ ] Kill switches: how apps turn features off for millions of users in seconds
 
 ## 💬 WhatsApp system design
-- [x] How does "last seen" stay accurate for 3 billion people? (presence, heartbeats, subscribe-on-view) → `posts/10-whatsapp-last-seen.md`
+- [x] How does "last seen" stay accurate for 3 billion people? (presence, heartbeats, subscribe-on-view) → `posts/11-whatsapp-last-seen.md`
 - [ ] Your phone was off for 3 days. How did every message still arrive, in order? (offline queues)
 - [ ] How does "Delete for everyone" work, and why the time limit?
 - [ ] How does WhatsApp Web work when your phone is off? (multi-device)

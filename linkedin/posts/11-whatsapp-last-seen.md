@@ -1,13 +1,13 @@
-# Post 10: How does WhatsApp "last seen" stay accurate for 3 billion people?
+# Post 11: How does WhatsApp "last seen" stay accurate for 3 billion people?
 
-**Status:** draft (for 2026-11-30) · **Topic:** system design · **Image:** `images/10-whatsapp-last-seen.png`
+**Status:** published 2026-11-30 · **Topic:** system design · **Image:** `images/11-whatsapp-last-seen.png`
 
 ---
 
 Copy from the box below (GitHub has a copy button at its top right). Line breaks stay exactly as they are.
 
 ```text
-Everyday Engineering #10
+Everyday Engineering #11
 
 How does WhatsApp "last seen" stay accurate for 3 billion people?
 
