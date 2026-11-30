@@ -1,13 +1,4 @@
-# Post 09: How does Spotify know a song you've never heard is your type?
-
-**Status:** draft (for 2026-11-29) · **Topic:** everyday AI (recommendations, embeddings) · **Image:** `images/09-discover-weekly.png`
-
----
-
-Copy from the box below (GitHub has a copy button at its top right). Line breaks stay exactly as they are.
-
-```text
-Everyday Engineering #9
+Everyday Engineering #10
 
 How does Spotify know a song you've never heard is your type?
 
@@ -47,14 +38,3 @@ So Discover Weekly isn't reading your mind. It's reading the playlists of millio
 Has an app ever found you a song you now can't stop playing?
 
 #EverydayEngineering #AI #MachineLearning #Recommendations #LearningInPublic
-```
-
----
-
-## Behind the post (for you, not for posting)
-- **Honesty check:** Discover Weekly launched in 2015 and refreshes every Monday with 30 songs. Spotify engineers have publicly described the three ingredients used in steps 1–4: collaborative filtering on listening data and user playlists, natural language processing on text written about music across the web, and audio models (convolutional neural networks on the raw audio; Sander Dieleman's 2014 blog post from his Spotify internship is the famous one). Today's exact system isn't public and has surely changed since then. The "14 times" story is illustrative.
-- **"A set of numbers" = an embedding.** This is the same idea as your embeddings lesson (`weeks/week-01/04-embeddings.ts`): chai and coffee were close because they appeared near the same words. Here, two songs are close because they appear in the same playlists. "Close" is measured with the same cosine similarity.
-- **Step 1 is collaborative filtering.** It doesn't need to know anything about the music itself, only who listened to what together. Its weakness is the "cold start" problem: a new song or a new user has no data yet. Step 4 exists to solve exactly that.
-- **Why skips matter:** most people never "like" a song, but everyone skips. These are called implicit signals (behaviour) as opposed to explicit signals (ratings). Spotify has said the 30-second mark matters, because that's also when a play counts as a stream for royalties.
-- **Safe vs. surprising is called exploration vs. exploitation.** Exploitation means giving you more of what's known to work. Exploration means trying something new to learn more about you. The same trade-off shows up in ads, Instagram reels and the YouTube home page.
-- **If someone brings up the "filter bubble":** a fair point. Recommendation systems can trap people in a narrow taste. The exploration part is partly there to counter that.
